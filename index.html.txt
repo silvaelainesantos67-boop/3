@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TDAH - Informação e Apoio</title>
+    
+    <!-- Fonte Google -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome para ícones -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" integrity="sha512-pQ3a+Y4zN95uX+R+Dz6kPRF3T+2QX0Kq5/1jF5fLZmxVYhcC3zUlF6k7vFVRz5VJZc1oAcfO3Vjq5wC3Q7UbsA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <style>
+        body {
+            font-family: 'Roboto', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f7fa;
+            color: #333;
+        }
+
+        header {
+            background: linear-gradient(90deg, #4CAF50, #2E7D32);
+            color: white;
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.8em;
+        }
+
+        header p {
+            font-size: 1.2em;
+            margin-top: 10px;
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            background-color: #2E7D32;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            color: white;
+            padding: 14px 20px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: background 0.3s;
+        }
+
+        nav a:hover {
+            background-color: #1B5E20;
+        }
+
+        section {
+            padding: 60px 20px;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        h2 {
+            color: #4CAF50;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        .content {
+            margin-bottom: 30px;
+            line-height: 1.6;
+        }
+
+        ul {
+            list-style-type: none;
+            padding: 0;
+        }
+
+        ul li {
+            background: #e8f5e9;
+            margin: 10px 0;
+            padding: 12px 15px;
+            border-radius: 5px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            background-color: #2E7D32;
+            color: white;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: #4CAF50;
+            color: white;
+            padding: 12px 25px;
+            text-decoration: none;
+            border-radius: 5px;
+            margin-top: 15px;
+            transition: background 0.3s;
+        }
+
+        .btn:hover {
+            background-color: #2E7D32;
+        }
+
+        .icon {
+            color: #4CAF50;
+            margin-right: 8px;
+        }
+
+        img {
+            max-width: 100%;
+            border-radius: 10px;
+            margin-top: 20px;
+        }
+
+        @media (max-width: 600px) {
+            nav {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Entendendo o TDAH</h1>
+        <p>Informação, apoio e estratégias para lidar com o Transtorno de Déficit de Atenção e Hiperatividade</p>
+    </header>
+
+    <nav>
+        <a href="#sobre">Sobre TDAH</a>
+        <a href="#sintomas">Sintomas</a>
+        <a href="#tratamento">Tratamento</a>
+        <a href="#dicas">Dicas</a>
+        <a href="#contato">Contato</a>
+    </nav>
+
+    <section id="sobre">
+        <h2>O que é TDAH?</h2>
+        <div class="content">
+            <p>O Transtorno de Déficit de Atenção e Hiperatividade (TDAH) é uma condição neurodesenvolvimental que afeta crianças e adultos, caracterizado por desatenção, impulsividade e, em alguns casos, hiperatividade.</p>
+            <img src="https://images.unsplash.com/photo-1607746882042-944635dfe10e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=MnwxfDB8MXxyYW5kb218MHx8dGRhaHxlbnwwfHx8fDE2ODU2NzQ2MDY&ixlib=rb-4.0.3&q=80&w=1080" alt="TDAH imagem ilustrativa">
+        </div>
+    </section>
+
+    <section id="sintomas">
+        <h2>Sintomas do TDAH</h2>
+        <div class="content">
+            <ul>
+                <li><i class="fas fa-brain icon"></i>Dificuldade de concentração e atenção prolongada</li>
+                <li><i class="fas fa-bolt icon"></i>Impulsividade e decisões rápidas sem pensar nas consequências</li>
+                <li><i class="fas fa-running icon"></i>Agitação ou hiperatividade (mais comum em crianças)</li>
+                <li><i class="fas fa-tasks icon"></i>Dificuldade em organizar tarefas e cumprir prazos</li>
+                <li><i class="fas fa-memory icon"></i>Esquecimento frequente e perda de objetos</li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="tratamento">
+        <h2>Tratamento</h2>
+        <div class="content">
+            <p>O tratamento do TDAH pode incluir:</p>
+            <ul>
+                <li><i class="fas fa-pills icon"></i>Medicação prescrita por um médico especialista</li>
+                <li><i class="fas fa-user-astronaut icon"></i>Terapia comportamental e psicológica</li>
+                <li><i class="fas fa-school icon"></i>Orientação escolar e familiar</li>
+                <li><i class="fas fa-cogs icon"></i>Adaptações no ambiente de estudo ou trabalho</li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="dicas">
+        <h2>Dicas para lidar com o TDAH</h2>
+        <div class="content">
+            <ul>
+                <li><i class="fas fa-list icon"></i>Organize tarefas em listas e use lembretes</li>
+                <li><i class="fas fa-clock icon"></i>Estabeleça rotinas consistentes</li>
+                <li><i class="fas fa-dumbbell icon"></i>Pratique atividades físicas regularmente</li>
+                <li><i class="fas fa-lightbulb icon"></i>Crie um ambiente de estudo ou trabalho sem distrações</li>
+                <li><i class="fas fa-hands-helping icon"></i>Busque apoio de grupos ou profissionais especializados</li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="contato">
+        <h2>Contato</h2>
+        <div class="content">
+            <p>Para mais informações ou apoio, você pode entrar em contato:</p>
+            <p><i class="fas fa-envelope icon"></i>Email: <a href="mailto:contato@tdahinfo.com" class="btn">contato@tdahinfo.com</a></p>
+            <p><i class="fas fa-phone icon"></i>Telefone: (11) 1234-5678</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 TDAH Informação e Apoio</p>
+    </footer>
+
+</body>
+</html>
